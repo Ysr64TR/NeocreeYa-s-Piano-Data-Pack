@@ -1,0 +1,1 @@
+$data modify storage piano:internal note_pitch set from storage piano:internal pitches[$(pitch_index)]

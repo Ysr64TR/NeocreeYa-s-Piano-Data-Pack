@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:conditional",
+    "condition": {
+        "type": "minecraft:int_value_check",
+        "value": "piano:note_order/to_note_order",
+        "test": 82
+    },
+    "on_false": {
+        "type": "minecraft:floor_div",
+        "right": 24,
+        "left": {
+            "type": "minecraft:sub",
+            "left": "piano:note_order/to_note_order",
+            "right": 10
+        }
+    },
+    "on_true": 2
+}

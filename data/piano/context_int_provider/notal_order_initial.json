@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:sub",
+    "left": "piano:positional_order",
+    "right": {
+        "type": "minecraft:div",
+        "left": {
+            "type": "minecraft:sub",
+            "left": "piano:positional_order",
+            "right": {
+                "type": "minecraft:mod",
+                "left": "piano:positional_order",
+                "right": 14
+            }
+        },
+        "right": 7
+    }
+}

@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:interaction, tag=piano] if data entity @s interaction run function piano:click_key

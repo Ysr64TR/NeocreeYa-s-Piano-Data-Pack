@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "A working piano inside Minecraft.",
+    "min_format": 128,
+    "max_format": 128
+  }
+}

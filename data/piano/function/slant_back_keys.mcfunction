@@ -1,0 +1,1 @@
+execute as @e[tag=piano, type=minecraft:block_display] run data modify entity @s transformation.left_rotation set value [0.01f, 0.0f, 0.0f, 1.0f]

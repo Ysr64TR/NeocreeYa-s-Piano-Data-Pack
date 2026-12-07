@@ -1,0 +1,3 @@
+$execute if predicate {type: "minecraft:int_value_check", test: "piano:instrument_index", value: 0} run return run playsound block.note_block.bass master @a ~ ~ ~ 100 $(note_pitch)
+$execute if predicate {type: "minecraft:int_value_check", test: "piano:instrument_index", value: 1} run return run playsound block.note_block.harp master @a ~ ~ ~ 100 $(note_pitch)
+$execute if predicate {type: "minecraft:int_value_check", test: "piano:instrument_index", value: 2} run return run playsound block.note_block.bell master @a ~ ~ ~ 100 $(note_pitch)
